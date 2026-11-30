@@ -17,7 +17,7 @@ repositories {
 dependencies {
     implementation(libs.kotlinx.coroutines.core)
 
-    implementation(libs.ktor.client.apache)
+    implementation(libs.ktor.client.apache5)
     implementation(libs.ktor.client.content.negotiation)
     implementation(libs.ktor.serialization.jackson)
 
