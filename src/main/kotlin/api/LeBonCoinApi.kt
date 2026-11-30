@@ -212,16 +212,16 @@ enum class Category(val id: Int) {
     GARDEN(52)
 }
 
-@JsonNaming(PropertyNamingStrategy.SnakeCaseStrategy::class)
+@JsonNaming(PropertyNamingStrategies.SnakeCaseStrategy::class)
 data class AuthInfo(val accessToken: String, val refreshToken: String)
 
-@JsonNaming(PropertyNamingStrategy.SnakeCaseStrategy::class)
+@JsonNaming(PropertyNamingStrategies.SnakeCaseStrategy::class)
 private data class PricingResponse(val pricingId: String, val options: List<PricingOption>)
 
-@JsonNaming(PropertyNamingStrategy.SnakeCaseStrategy::class)
+@JsonNaming(PropertyNamingStrategies.SnakeCaseStrategy::class)
 private data class PricingOption(val name: String, val priceCentsTaxIncl: Int, val priceCentsTaxExcl: Int)
 
 private data class ImageRef(val filename: String, val url: String)
 
-@JsonNaming(PropertyNamingStrategy.SnakeCaseStrategy::class)
+@JsonNaming(PropertyNamingStrategies.SnakeCaseStrategy::class)
 data class AdCreationResponse(val status: String, val adId: String)
