@@ -4,7 +4,7 @@ import com.fasterxml.jackson.databind.*
 import com.fasterxml.jackson.databind.annotation.*
 import io.ktor.client.*
 import io.ktor.client.call.*
-import io.ktor.client.engine.apache.*
+import io.ktor.client.engine.apache5.Apache5
 import io.ktor.client.plugins.contentnegotiation.*
 import io.ktor.client.request.*
 import io.ktor.client.request.forms.*
@@ -16,7 +16,7 @@ class LeBonCoin(
     val rootUrl: String = "https://api.leboncoin.fr/api",
     val apiKey: String = "ba0c2dad52b3ec"
 ) {
-    private val http = HttpClient(Apache) {
+    private val http = HttpClient(Apache5) {
         install(ContentNegotiation) {
             jackson {
                 configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false)
